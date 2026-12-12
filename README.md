@@ -9,7 +9,9 @@ Package license: Apache-2.0
 
 Summary: PEP 567 Backport
 
-PEP 567 Backport
+Development: http://github.com/MagicStack/contextvars
+
+Implements a backport of Python 3.7 contextvar module (see PEP 567)
 
 Current build status
 ====================
