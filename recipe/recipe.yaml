@@ -37,7 +37,7 @@ tests:
 
 about:
   homepage: http://github.com/MagicStack/contextvars
-  repository: home: http://github.com/MagicStack/contextvars
+  repository: http://github.com/MagicStack/contextvars
   license: Apache-2.0
   license_file: LICENSE
   summary: PEP 567 Backport
