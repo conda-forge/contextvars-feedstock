@@ -37,11 +37,12 @@ tests:
 
 about:
   homepage: http://github.com/MagicStack/contextvars
+  repository: home: http://github.com/MagicStack/contextvars
   license: Apache-2.0
   license_file: LICENSE
   summary: PEP 567 Backport
   description: |
-    PEP 567 Backport
+    Implements a backport of Python 3.7 contextvar module (see PEP 567)
 
 extra:
   recipe-maintainers:
